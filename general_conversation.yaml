@@ -1,0 +1,66 @@
+# General Conversation
+
+# STOP and START words
+GREETING_MORNING: "Good morning <name>."
+REPLY_GREETING_MORNING: "Good morning <name>."
+READY_Q:
+ - "Ready?"
+ - "Are you ready?"
+ - "Ready for me to send?"
+ - "Good to go?"
+
+READY_YES:
+ - "Yep, I'm ready."
+ - "Yes, I'm good to go."
+
+READY_NO:
+ - "No, I'm not ready."
+
+# Thanks, Filler, Etc
+THANKS: 
+ - "Thank you <name>."
+ - "Thanks!"
+ - "Appreciate it."
+ - "Thank ya"
+
+ACK:
+ - "Okay."
+ - "Got it."
+ - "Understood."
+ - "Roger that."
+ - "Affirmative."
+ - "Whatever you say."
+ - "Sure Thing."
+ - "Sure."
+
+NO_ACK:
+ - "No."
+ - "Nope."
+ - "Naw."
+
+GOOD_LUCK: 
+ - "Good luck."
+ - "Good luck with that."
+
+GOOD_NIGHT:
+ - "Good night."
+ - "Night."
+ - "Sleep well."
+ - "Zzzz."
+
+# Get and status updates
+GET_WEATHER: 
+ - "How's the weather?"
+ - "What's the weather like?"
+
+GET_OVERALL:
+ - "Send me an overall update."
+ - "How you feeling?"
+ - "Send me everything."
+
+# Firmware update
+FW_START: 
+ - "Hey I have a firmware update for you."
+ - "I have a firmware update for you."
+FW_RTS: "Are you ready to receive it?"
+FW_ACK: "Got the file, I'll be back after updating.""
